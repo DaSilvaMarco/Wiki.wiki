@@ -1,3 +1,7 @@
-## Home
+## Git
 
-- [AngularJS] - HTML enhanced for web apps!
+Créer et basculer sur la nouvelle branche.
+```bash
+git checkout -b "GET-XXX-NAME"
+```
+
