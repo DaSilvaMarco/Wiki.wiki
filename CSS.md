@@ -49,6 +49,10 @@ Responsive with mixins.
       @content;
     }
   }
+```
+
+How to use.
+```css
     .section {
       background-color: orange;
       height: 80vh;
