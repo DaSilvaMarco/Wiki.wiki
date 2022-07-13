@@ -25,7 +25,7 @@ Import the file in main.scss with is linked in 'index.js'
 @import '~${RELATIVE_PATH}';
 
 Breakpoints :
-```text
+```css
 sm: up to 640px // => @media (min-width: 640px) {...}
 md: from 768px // => @media (min-width: 768px) {...}
 lg: from 1024px // => @media (min-width: 1024px) {...}
