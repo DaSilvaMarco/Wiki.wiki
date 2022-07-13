@@ -43,3 +43,8 @@ Install sass.
 npm install -g sass
 ```
 
+Compile css with scss.
+```bash
+sass --watch input.scss output.css OR sass --watch repo/file:repo/repo/file
+```
+
