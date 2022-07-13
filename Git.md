@@ -8,7 +8,12 @@ Watch modified files.
 git status
 ```
 
-See wich code is modified specificly (likNe in VS Code).
+Watch all the commits.
+```bash
+git log
+```
+
+See wich code is modified specificly (like in VS Code).
 ```bash
 git diff
 ```
@@ -39,6 +44,43 @@ You have to pick the first one and fixup or squash with all others.
 ```bash
 git rebase -i HEAD~${NUMBER_OF_COMMITS}
 ```
+
+Abort the rebase.
+```bash
+git rebase --abort
+```
+
+Reset the branch (before commit).
+```bash
+git checkout .
+```
+ou
+
+```bash
+git restore --staged
+```
+
+Options for git stash
+```bash
+git stash --help
+```
+
+Copy the changes.
+```bash
+git stash
+```
+
+Paste the changes and delete from stash
+```bash
+git stash pop
+```
+
+Watch the list of stash
+```bash
+git stash list
+```
+
+
 
 
 
