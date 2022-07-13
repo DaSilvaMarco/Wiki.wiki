@@ -2,6 +2,8 @@
 
 Mobile first !
 
+Use normalize CSS : [Link](https://necolas.github.io/normalize.css/)
+
 Use sass or scss, encapsulate children in parent (for no conflict), name in kebab-case, name of the component first.
 HTML : 
 ```html
