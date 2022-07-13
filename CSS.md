@@ -19,3 +19,8 @@ CSS :
   }
 }
 ```
+
+Names of classes and files has to be in kebab-case with the name of the component first.
+```css
+.header-button
+```
