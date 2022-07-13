@@ -1,5 +1,7 @@
 ## Rules
 
+
+Always encapsulate the children class in the parent for no conflict.
 HTML : 
 ```html
 <section className="section">
@@ -7,7 +9,7 @@ HTML :
   </div>
 </section>
 ```
-CSS:
+CSS :
 ```css
 .section {
   width: 100%;
