@@ -1,7 +1,7 @@
 ## Rules
 
 
-Always encapsulate the children class in the parent for no conflict. Class names has to be in kebab-case with the name of the component first
+Use sass or scss, encapsulate children in parent (for no conflict), name in kebab-case, name of the component first.
 HTML : 
 ```html
 <section className="home-section">
@@ -19,3 +19,6 @@ CSS :
   }
 }
 ```
+Import the file in main.scss.
+```css
+@import '~${RELATIVE_PATH}';
