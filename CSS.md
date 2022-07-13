@@ -40,6 +40,17 @@ xl: from 1280px // => @media (min-width: 1280px) {...}
 xxl: from 1536px // => @media (min-width: 1536px) {...}
 ```
 
+Responsive with mixins.
+```css
+  $phone: 768px;
+
+  @mixin phone {
+    @media (min-width: #{$phone - 1px} ) {
+      @content;
+    }
+  }
+```
+
 ## Sass
 
 Install sass.
