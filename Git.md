@@ -57,16 +57,6 @@ Abort the rebase.
 git rebase --abort
 ```
 
-Reset the branch (before commit).
-```bash
-git checkout .
-```
-ou
-
-```bash
-git restore --staged
-```
-
 ## Stash
 
 Options for git stash
@@ -93,6 +83,18 @@ Watch all the commits.
 ```bash
 git log
 ```
+## Reset
+
+Reset the branch (before commit).
+```bash
+git checkout .
+```
+ou
+
+```bash
+git restore --staged
+```
+
 
 
 
