@@ -60,6 +60,8 @@ ou
 git restore --staged
 ```
 
+## Stash
+
 Options for git stash
 ```bash
 git stash --help
