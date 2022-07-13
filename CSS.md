@@ -27,6 +27,10 @@ Import the file in main.scss with is linked in 'index.js'
 @import '~${RELATIVE_PATH}';
 ```
 ## Responsive
+Define width with pixel.
+```html
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+```
 Breakpoints :
 ```css
 sm: up to 640px // => @media (min-width: 640px) {...}
@@ -47,4 +51,10 @@ Compile css with scss.
 ```bash
 sass --watch input.scss output.css OR sass --watch repo/file:repo/repo/file
 ```
+Defining variables.
+```bash
+$font-stack: Helvetica, sans-serif;
+$primary-color: #333;
+```
+
 
