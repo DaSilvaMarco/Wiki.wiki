@@ -19,6 +19,6 @@ CSS :
   }
 }
 ```
-Import the file in main.scss.
+Import the file in main.scss with is linked in 'index.js'
 ```css
 @import '~${RELATIVE_PATH}';
