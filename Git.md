@@ -17,13 +17,7 @@ git diff
 
 Add all modified files to index of the commit.
 ```bash
-git add .
-```
-OR
-
-Add a specific file to the index of the commit.
-```bash
-git add ${NAME}
+git add . OR git add ${NAME}
 ```
 
 Push the index in the commit (-m for non interactive commit).
@@ -86,14 +80,8 @@ git stash list
 
 Reset the branch (before commit).
 ```bash
-git checkout .
+git checkout . OR git restore --staged
 ```
-ou
-
-```bash
-git restore --staged
-```
-
 
 
 
