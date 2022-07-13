@@ -49,6 +49,15 @@ Responsive with mixins.
       @content;
     }
   }
+    .section {
+      background-color: orange;
+      height: 80vh;
+      width: 100%;
+
+      @include phone {
+        background-color: red;
+      }
+    }
 ```
 
 ## Sass
