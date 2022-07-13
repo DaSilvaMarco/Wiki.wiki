@@ -15,7 +15,6 @@ See wich code is modified specificly (like in VS Code).
 git diff
 ```
 
-
 Add all modified files to index of the commit.
 ```bash
 git add .
@@ -35,6 +34,11 @@ git commit -m "[GET-${XXX}-${NAME}]"
 Push the commit to the distant repository. (-f or --force-with-lease)
 ```bash
 git push
+```
+
+Watch all the commits.
+```bash
+git log
 ```
 
 ## Rebase
@@ -77,11 +81,6 @@ git stash pop
 Watch the list of stash
 ```bash
 git stash list
-```
-
-Watch all the commits.
-```bash
-git log
 ```
 ## Reset
 
