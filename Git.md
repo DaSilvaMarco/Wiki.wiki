@@ -1,5 +1,3 @@
-## Git
-
 Create and move to new branch.
 ```bash
 git checkout -b "GET-${XXX}-${NAME}"
