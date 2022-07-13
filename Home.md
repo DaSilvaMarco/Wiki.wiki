@@ -1,3 +1,3 @@
 Sommaire :
 
-[Git](https://github.com/DaSilvaMarco/Wiki/wiki/Git) - Commandes Git.
+- [GIT](https://github.com/DaSilvaMarco/Wiki/wiki/Git)
