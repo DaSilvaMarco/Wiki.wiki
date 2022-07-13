@@ -37,6 +37,15 @@ Push the commit to the distant repository. (-f or --force-with-lease)
 git push
 ```
 
+## Rebase
+Update the branch with main
+```bash
+git checkout ${MAIN}
+git pull
+git checkout ${BRANCH}
+git pull origin ${MAIN}
+```
+
 Merge various commits.
 You have to pick the first one and fixup or squash with all others.
 ```bash
