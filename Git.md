@@ -1,3 +1,5 @@
+## Base
+
 Create and move to new branch.
 ```bash
 git checkout -b "GET-${XXX}-${NAME}"
@@ -6,11 +8,6 @@ git checkout -b "GET-${XXX}-${NAME}"
 Watch modified files.
 ```bash
 git status
-```
-
-Watch all the commits.
-```bash
-git log
 ```
 
 See wich code is modified specificly (like in VS Code).
@@ -23,6 +20,7 @@ Add all modified files to index of the commit.
 ```bash
 git add .
 ```
+OR
 
 Add a specific file to the index of the commit.
 ```bash
@@ -34,7 +32,7 @@ Push the index in the commit (-m for non interactive commit).
 git commit -m "[GET-${XXX}-${NAME}]"
 ```
 
-Push the commit to the distant repository.
+Push the commit to the distant repository. (-f or --force-with-lease)
 ```bash
 git push
 ```
@@ -80,6 +78,11 @@ git stash pop
 Watch the list of stash
 ```bash
 git stash list
+```
+
+Watch all the commits.
+```bash
+git log
 ```
 
 
