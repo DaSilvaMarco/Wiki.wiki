@@ -15,6 +15,7 @@ See wich code is modified specificly (likNe in VS Code).
 git diff
 ```
 
+
 Add all modified files to index of the commit.
 ```bash
 git add .
