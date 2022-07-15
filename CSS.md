@@ -2,7 +2,7 @@
 
 Mobile first !
 
-Use [NormalizeCSS](https://necolas.github.io/normalize.css/)
+Use [NormalizeCSS](https://necolas.github.io/normalize.css/) (reset the css for all the navigators)
 
 Use sass or scss, encapsulate children in parent (for no conflict), name in kebab-case, name of the component first.
 HTML : 
