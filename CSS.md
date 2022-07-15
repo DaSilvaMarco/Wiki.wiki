@@ -81,4 +81,8 @@ $font-stack: Helvetica, sans-serif;
 $primary-color: #333;
 ```
 
+## Tailwind
+how to install for react:
+https://tailwindcss.com/docs/guides/create-react-app
+
 
