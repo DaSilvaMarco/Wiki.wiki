@@ -12,6 +12,11 @@ Décisions prises fondées sur l'état perçu de :
 
 Scrum permet à l'unité scrum (Scrum master, PO, devs) de s'autogéré et de se focaliser sur l'objectif produit, des décisions en interne pour savoir qui fait quoi, quand et comment
 
+Les sprint permettent:
+- de la prédictibilité
+- de l'inspection
+- de l'adaptation
+
 ## Scrum team
 
 **devs** :
