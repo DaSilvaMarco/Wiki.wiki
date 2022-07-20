@@ -29,10 +29,10 @@ Les sprint permettent:
 **Product Owner** :
 - maximiser la valeur du produit du travail des devs
 - formuler et communiquer sur l'objectif
-- créer le backlog avec l'aide des devs
+- va priorisé le backlog avec l'aide des devs
 
 **Scrum Master** :
-- gère l'organisation de l'équipe
+- faire en sorte que l'équipe se gère
 - gère la gestion du produit de l'équipe
 - la bonne compréhension du backlog
 - accompagne, forme et encadre l'organisation dans le scrum
