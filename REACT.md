@@ -12,6 +12,14 @@ class MonComposant {
 }
 ```
 
+```javascript
+const MonComposant = () => {
+  
+  return (
+
+  );
+};
+
 ## Create
 
 Create a simple react app, move to directory and run localhost:3000
