@@ -1,6 +1,18 @@
 ![](https://www.visual-paradigm.com/servlet/editor-content/scrum/what-are-scrum-ceremonies/sites/7/2018/11/the-agile-scrum-framework.png)
 
-## Scrum team : 
+## Le Scrum
+Fondé sur l'empirisme et la pensée lean 
+(empirisme : la connaissance provient de l'expérience et la prise de décision s'appuie sur l'observation des faits)
+(pensée lean : réduit le gaspillage et se focalise sur l'essentiel)
+
+Décisions prises fondées sur l'état perçu de :
+- inspection : permet l'adaptation
+- adaptation : doit être effectuée le plus rapidement possible pour éviter les soucis
+- valeurs scrum : engagement, focus, ouverture, respect et courage
+
+Scrum permet à l'unité scrum (Scrum master, PO, devs) de s'autogéré et de se focaliser sur l'objectif produit, des décisions en interne pour savoir qui fait quoi, quand et comment
+
+## Scrum team
 
 **devs** :
 - s'engagent à traiter tout ou partie utile d'un incrément à chaque sprint
