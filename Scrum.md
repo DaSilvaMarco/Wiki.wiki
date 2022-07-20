@@ -1,6 +1,6 @@
 ![](https://www.visual-paradigm.com/servlet/editor-content/scrum/what-are-scrum-ceremonies/sites/7/2018/11/the-agile-scrum-framework.png)
 
-Scrum team : 
+## Scrum team : 
 
 **devs** :
 - s'engagent à traiter tout ou partie utile d'un incrément à chaque sprint
@@ -19,3 +19,26 @@ Scrum team :
 - gère la gestion du produit de l'équipe
 - la bonne compréhension du backlog
 - accompagne, forme et encadre l'organisation dans le scrum
+
+## Règles du sprint
+
+###base du sprint
+**Sprint planning**
+- présente le travail à effectuer
+- **pourquoi** ce sprint est important ?
+- **que** peut-on faire durant le sprint ?
+- **comment** le travail sera réalisé ?
+
+**Implémentation**
+- des daily de 15 minutes permettant d'inspecter la progression et de faire des retours à l'équipe
+
+**Sprint review**
+- inspecter le résultat et s'adapter au prochain sprint
+
+**Sprint rétrospective**
+- chercher des pistes pour améliorer la qualité et l'éfficacité
+
+###règles additionnelles du sprint
+- Aucun changement dans le sprint
+- objectifs de qualités jamais revus à la baisse
+- le périmètre de sprint peut être clarifié et renégocié avec le PO.
