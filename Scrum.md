@@ -22,7 +22,7 @@
 
 ## Règles du sprint
 
-###base du sprint
+### base du sprint
 **Sprint planning**
 - présente le travail à effectuer
 - **pourquoi** ce sprint est important ?
@@ -36,9 +36,9 @@
 - inspecter le résultat et s'adapter au prochain sprint
 
 **Sprint rétrospective**
-- chercher des pistes pour améliorer la qualité et l'éfficacité
+- chercher des pistes pour améliorer la qualité et l’efficacité
 
-###règles additionnelles du sprint
+### règles additionnelles du sprint
 - Aucun changement dans le sprint
 - objectifs de qualités jamais revus à la baisse
 - le périmètre de sprint peut être clarifié et renégocié avec le PO.
