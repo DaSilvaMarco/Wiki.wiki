@@ -1,3 +1,17 @@
+## Base
+React utilise le virtualDom contrairement à Angular et vue qui utilisent le ShadowDom
+
+Les composants React peuvent être fonctionnels ou de class
+
+```javascript
+class MonComposant {
+constructor (props) {
+super(props)
+this.props = props;
+}
+}
+```
+
 ## Create
 
 Create a simple react app, move to directory and run localhost:3000
