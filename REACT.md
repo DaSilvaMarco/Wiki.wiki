@@ -5,10 +5,10 @@ Les composants React peuvent être fonctionnels ou de class
 
 ```javascript
 class MonComposant {
-constructor (props) {
-super(props)
-this.props = props;
-}
+  constructor (props) {
+    super(props)
+    this.props = props;
+  }
 }
 ```
 
