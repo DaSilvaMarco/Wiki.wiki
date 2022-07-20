@@ -3,4 +3,4 @@ Sommaire :
 - [GIT](https://github.com/DaSilvaMarco/Wiki/wiki/Git)
 - [REACT](https://github.com/DaSilvaMarco/Wiki/wiki/React)
 - [CSS](https://github.com/DaSilvaMarco/Wiki/wiki/CSS)
-- [SCRUM](https://github.com/DaSilvaMarco/Wiki/wiki/SCRUM)
+- [SCRUM](https://github.com/DaSilvaMarco/Wiki/wiki/Scrum)
