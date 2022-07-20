@@ -1,1 +1,1 @@
-![](https://git-scm.com/images/logo@2x.png)
+![](https://www.visual-paradigm.com/servlet/editor-content/scrum/what-are-scrum-ceremonies/sites/7/2018/11/the-agile-scrum-framework.png)
