@@ -1,5 +1,5 @@
 ## Base
-React utilise le virtualDom contrairement à Angular et vue qui utilisent le ShadowDom
+React utilise le **virtualDom** contrairement à Angular et vue qui utilisent le ShadowDom
 
 Les composants React peuvent être fonctionnels ou de class
 
@@ -20,6 +20,13 @@ const MonComposant = () => {
   );
 };
 ```
+
+## Hooks
+Appeler les hooks toujours à la racine du composant.
+Jamais de boucle avec un hook à l'intérieur.
+Le nombre de hooks renvoyé doit toujours être identique.
+
+- **useState** : 
 
 ## Create
 
