@@ -83,6 +83,11 @@ Reset the branch (before commit).
 git checkout . OR git restore --staged
 ```
 
+Reset a x commits (after commit).
+```bash
+git reset --hard HEAD~x
+```
+
 
 
 
