@@ -55,6 +55,10 @@ Abort the rebase.
 git rebase --abort
 ```
 
+```bash
+git pull --rebase origin develop
+```
+
 ## Stash
 
 Options for git stash
