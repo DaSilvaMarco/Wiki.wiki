@@ -91,6 +91,10 @@ Reset a x commits (after commit).
 ```bash
 git reset --hard HEAD~x
 ```
+Reset a local branch to a distant branch.
+```bash
+git reset --hard branch
+```
 
 
 
