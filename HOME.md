@@ -4,3 +4,4 @@ Sommaire :
 - [REACT](https://github.com/DaSilvaMarco/Wiki/wiki/React)
 - [CSS](https://github.com/DaSilvaMarco/Wiki/wiki/CSS)
 - [SCRUM](https://github.com/DaSilvaMarco/Wiki/wiki/Scrum)
+- [REDUX](https://github.com/DaSilvaMarco/Wiki/wiki/Redux)
