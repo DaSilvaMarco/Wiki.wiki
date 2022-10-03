@@ -5,4 +5,4 @@ Sommaire :
 - [CSS](https://github.com/DaSilvaMarco/Wiki/wiki/CSS)
 - [SCRUM](https://github.com/DaSilvaMarco/Wiki/wiki/Scrum)
 - [REDUX](https://github.com/DaSilvaMarco/Wiki/wiki/Redux)
-- [ACTIVITY] (https://github.com/DaSilvaMarco/Wiki/wiki/activity)
+- [ACTIVITY](https://github.com/DaSilvaMarco/Wiki/wiki/activity)
