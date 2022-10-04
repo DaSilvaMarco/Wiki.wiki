@@ -48,6 +48,10 @@ bin/console doctrine:database:create
 bin/console doctrine:migrations:migrate
 ```
 
+Restart node container
+```bash
+docker restart sardine-box_node_1
+```
 
 Create initial table
 ```
