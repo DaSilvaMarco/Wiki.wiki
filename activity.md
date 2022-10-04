@@ -48,6 +48,7 @@ bin/console doctrine:database:create
 bin/console doctrine:migrations:migrate
 ```
 
+
 Create initial table
 ```
 aws dynamodb create-table \
