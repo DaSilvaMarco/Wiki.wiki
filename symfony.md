@@ -3,3 +3,8 @@ Tests in html
 bin/phpunit tests/Unit/ --coverage-html coverage
 ```
 
+Lint
+```bash
+vendor/bin/php-cs-fixer fix src/
+```
+
