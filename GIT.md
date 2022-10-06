@@ -96,6 +96,17 @@ Reset a local branch to a distant branch.
 git reset --hard branch
 ```
 
+## Amend
+
+Remove a file or a repo to a commit
+```bash
+git rm FILE OR REPO -r
+```
+
+Modify a commit without committing another one
+```bash
+git commit --amend --no-edit
+```
 
 
 
