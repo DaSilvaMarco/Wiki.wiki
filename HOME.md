@@ -5,6 +5,6 @@ Sommaire :
 - [CSS](https://github.com/DaSilvaMarco/Wiki/wiki/CSS)
 - [SCRUM](https://github.com/DaSilvaMarco/Wiki/wiki/Scrum)
 - [REDUX](https://github.com/DaSilvaMarco/Wiki/wiki/Redux)
-- [ACTIVITY](https://github.com/DaSilvaMarco/Wiki/wiki/activity)
+- [FLEX OFFICE](https://github.com/DaSilvaMarco/Wiki/wiki/activity)
 - [DOCKER](https://github.com/DaSilvaMarco/Wiki/wiki/docker)
 - [SYMFONY](https://github.com/DaSilvaMarco/Wiki/wiki/symfony)
