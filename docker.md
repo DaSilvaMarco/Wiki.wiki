@@ -12,3 +12,8 @@ Restart a container
 ```bash
 docker restart NAMEOFCONTAINER
 ```
+
+Restart all containers
+```bash
+docker-compose restart
+```
