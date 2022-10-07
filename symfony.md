@@ -8,4 +8,9 @@ Lint
 vendor/bin/php-cs-fixer fix src/
 ```
 
+PhpStan
+```bash
+vendor/bin/phpstan analyze
+```
+
 
