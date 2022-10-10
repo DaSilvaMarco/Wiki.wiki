@@ -13,4 +13,9 @@ PhpStan
 vendor/bin/phpstan analyze
 ```
 
+Play fixtures
+```bash
+bin/console haut:fixtures:load -n
+```
+
 
