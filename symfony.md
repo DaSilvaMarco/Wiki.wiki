@@ -18,4 +18,9 @@ Play fixtures
 bin/console haut:fixtures:load -n
 ```
 
+Play fixtures in specific env
+```bash
+bin/console haut:fix:load -n --env=test
+```
+
 
