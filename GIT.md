@@ -84,8 +84,9 @@ git stash list
 
 Reset the branch (before commit).
 ```bash
-git checkout . OR git restore --staged
+git checkout . OR git restore --staged OR git reset --hard
 ```
+
 
 Reset a x commits (after commit).
 ```bash
