@@ -17,3 +17,8 @@ Restart all containers
 ```bash
 docker-compose restart
 ```
+
+Watch logs of the container
+```bash
+docker logs sardine-box_php_1
+```
