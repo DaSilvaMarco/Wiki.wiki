@@ -23,4 +23,9 @@ Play fixtures in specific env
 bin/console haut:fix:load -n --env=test
 ```
 
+Play tests
+```bash
+bin/phpunit tests/Functionnal/PlanningTest.php
+```
+
 
