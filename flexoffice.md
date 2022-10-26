@@ -36,8 +36,8 @@ Connect to git-registry
 ```
 
 ```bash
-sudo setfacl -dR -m u:$(whoami):rwX -m u:"1000":rwX -m u:"9999":rwX
-sudo setfacl -R -m u:$(whoami):rwX -m u:"1000":rwX -m u:"9999":rwX
+sudo setfacl -dR -m u:$(whoami):rwX -m u:"1000":rwX -m u:"9999":rwX .
+sudo setfacl -R -m u:$(whoami):rwX -m u:"1000":rwX -m u:"9999":rwX .
 ```
 
 ```bash
