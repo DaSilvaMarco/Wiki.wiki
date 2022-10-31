@@ -31,8 +31,9 @@ Create gitlab token on Gitlab
 
 Connect to git-registry
 ```
-1 - Choose username.
-2 - Password = your Gitlab Token.
+1 - docker login git-registry.golinmo.com -u <username> -p <token>
+2 - Choose username.
+3 - Password = your Gitlab Token.
 ```
 
 ```bash
