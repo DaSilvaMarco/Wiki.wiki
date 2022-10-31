@@ -45,7 +45,7 @@ sudo setfacl -R -m u:$(whoami):rwX -m u:"1000":rwX -m u:"9999":rwX .
 docker-compose up -d --build
 docker exec -ti sardine-box_php_1 ash
 composer install
-bin/console doctrine:database:create
+bin/console doctrine:database:create --env test
 bin/console doctrine:migrations:migrate
 ```
 
