@@ -28,4 +28,9 @@ Play tests
 bin/phpunit tests/Functionnal/PlanningTest.php
 ```
 
+debug routes in symfony
+```bash
+php bin/console debug:route
+```
+
 
