@@ -33,4 +33,14 @@ debug routes in symfony
 php bin/console debug:route
 ```
 
+#PHP/Symfony
+
+remake the database
+```bash
+bin/console doctrine:database:drop --force
+bin/console doctrine:database:create
+bin/console doctrine:migrations:migrate
+bin/console hautelook:fixtures:load -n
+```
+
 
