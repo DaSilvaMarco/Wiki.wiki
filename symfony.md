@@ -33,7 +33,7 @@ debug routes in symfony
 php bin/console debug:route
 ```
 
-#PHP/Symfony
+PHP/SYMFONY
 
 remake the database
 ```bash
