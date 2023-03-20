@@ -48,6 +48,11 @@ clear symfony cache
 php bin/console cache:pool:clear cache.app
 ```
 
+To see service keys config
+```bash
+php bin/console debug:config NAMEOFSERVICE
+```
+
 PHP/SYMFONY
 
 remake the database
