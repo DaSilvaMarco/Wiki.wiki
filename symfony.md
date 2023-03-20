@@ -48,10 +48,17 @@ clear symfony cache
 php bin/console cache:pool:clear cache.app
 ```
 
-To see service keys config
+To see bundle keys config
 ```bash
-php bin/console debug:config NAMEOFSERVICE
+php bin/console debug:config NAMEOFBUNDLE
 ```
+
+To see bundle config examples
+```bash
+php bin/console config:dump NAMEOFBUNDLE
+```
+
+php bin/console config:dump twig
 
 PHP/SYMFONY
 
