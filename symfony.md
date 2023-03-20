@@ -38,6 +38,11 @@ debug twig (access to all filters)
 php bin/console debug:twig
 ```
 
+debug autowiring (to see all services)
+```bash
+php bin/console debug:autowiring
+```
+
 PHP/SYMFONY
 
 remake the database
