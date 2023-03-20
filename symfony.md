@@ -43,6 +43,11 @@ debug autowiring (to see all services)
 php bin/console debug:autowiring
 ```
 
+clear symfony cache
+```bash
+php bin/console cache:pool:clear cache.app
+```
+
 PHP/SYMFONY
 
 remake the database
