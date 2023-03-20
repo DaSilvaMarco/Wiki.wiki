@@ -33,6 +33,11 @@ debug routes in symfony
 php bin/console debug:route
 ```
 
+debug twig (access to all filters)
+```bash
+php bin/console debug:twig
+```
+
 PHP/SYMFONY
 
 remake the database
