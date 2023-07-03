@@ -10,4 +10,4 @@ Sommaire :
 - [SYMFONY](https://github.com/DaSilvaMarco/Wiki/wiki/symfony)
 - [PANTHER](https://github.com/DaSilvaMarco/Wiki/wiki/panther)
 - [API PLATFORM](https://github.com/DaSilvaMarco/Wiki/wiki/apiplatform)
-- [ALGORITHME](https://github/DaSilvaMarco/wiki/algorithm)
+- [ALGORITHME](https://github.com/DaSilvaMarco/Wiki/wiki/Algorithme)
