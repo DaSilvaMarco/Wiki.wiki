@@ -1,10 +1,7 @@
-connexion à la bdd via tunnel ssh:
+- base de données relationnelles, permet la création de relation entre deux tables
+- base de données non relationnelles (json) faites pour les grosses données et une rapidité de lecture/écriture
 
-- refresh-mfa-aws.sh pour demander une connexion au bastion
-- rentrer le token de l'authenticator
-- se connecter au bastion avec ssh bastion-offprod
-- configurer l'IDE pour se connecter à la BDD
-  - ajouter une BDD dans l'IDE classiquement
-  - récupérer le password, username, endpoint de amazon aws et les c/c dans l'IDE
-  - onglet ssh/ssl, use ssh tunnel, ec2-user@bastion-offprod:22
-  - cliquer sur la bulle [x sur x] et définir les bdd que l'ont veut afficher
+- fonctionnellement la base de données n'est pas faite pour le delete, des fichiers logique sont crées pour manipuler plusieurs ligne, l'update et le delete rendent l'accès à ces fichiers impossible le temps de la manipulation
+
+- procedure : une fonction sql
+- transaction : un regroupement d'instruction sql regroupées qui ne se termine qu'à la fin de toutes les instructions.
