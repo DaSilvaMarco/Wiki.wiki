@@ -11,5 +11,5 @@ Sommaire :
 - [PANTHER](https://github.com/DaSilvaMarco/Wiki/wiki/panther)
 - [API PLATFORM](https://github.com/DaSilvaMarco/Wiki/wiki/apiplatform)
 - [ALGORITHME](https://github.com/DaSilvaMarco/Wiki/wiki/Algorithme)
-- [CONNEXION BDD SSH](https://github.com/DaSilvaMarco/Wiki/wiki/Bdd)
+- [CONNEXION BDD SSH](https://github.com/DaSilvaMarco/Wiki/wiki/Bddssh)
 - [BDD](https://github.com/DaSilvaMarco/Wiki/wiki/Bdd)
