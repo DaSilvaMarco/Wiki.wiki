@@ -42,5 +42,8 @@ Create a react app with typescript
 npx create-react-app my-app --template typescript
 ```
 
+![](https://drive.google.com/drive/u/0/folders/1ZEDRSWO1fY2u8fHOIYYsoi38h136ZVUD)
+
+
 
 
