@@ -2,7 +2,7 @@
 
 Create and move to new branch.
 ```bash
-git checkout -b "GET-${XXX}-${NAME}"
+git checkout -b "${MESSAGE}"
 ```
 
 Watch modified files.
@@ -17,12 +17,15 @@ git diff
 
 Add all modified files to index of the commit.
 ```bash
-git add . OR git add ${NAME}
+git add .
+```
+```bash
+git add ${NAME}
 ```
 
-Push the index in the commit (-m for non interactive commit).
+Push the indexed files in the commit (-m for non interactive commit).
 ```bash
-git commit -m "[GET-${XXX}-${NAME}]"
+git commit -m "${MESSAGE}"
 ```
 
 Push the commit to the distant repository. (-f or --force-with-lease)
@@ -38,10 +41,7 @@ git log
 ## Rebase
 Update the branch with main
 ```bash
-git checkout ${MAIN}
-git pull
-git checkout ${BRANCH}
-git pull origin ${MAIN}
+git pull --rebase origin main
 ```
 
 Merge various commits.
@@ -53,10 +53,6 @@ git rebase -i HEAD~${NUMBER_OF_COMMITS}
 Abort the rebase.
 ```bash
 git rebase --abort
-```
-
-```bash
-git pull --rebase origin develop
 ```
 
 ## Stash
@@ -84,14 +80,20 @@ git stash list
 
 Reset the branch (before commit).
 ```bash
-git checkout . OR git restore --staged OR git reset --hard
+git checkout .
 ```
-
+```bash
+git restore --staged
+```
+```bash
+git reset --hard
+```
 
 Reset a x commits (after commit).
 ```bash
 git reset --hard HEAD~x
 ```
+
 Reset a local branch to a distant branch.
 ```bash
 git reset --hard branch
@@ -99,14 +101,20 @@ git reset --hard branch
 
 ## Amend
 
-Remove a file or a repo to a commit
-```bash
-git rm FILE OR REPO -r
-```
-
 Modify a commit without committing another one
 ```bash
 git commit --amend --no-edit
+```
+
+## Remove
+
+Remove a file or a repo to a commit
+```bash
+git rm ${FILE} -r
+```
+
+```bash
+git rm ${REPO} -r
 ```
 
 
