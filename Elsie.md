@@ -37,8 +37,10 @@ test.describe('description', async () => {
     await page.keyboard.press('Enter');
     await expect(page.locator('h1').first()).toHaveText(/Raton Laveur/);
   });
-});```
+});
+```
 
+Comment mocker certains appels
 ```js
 test('how to mock', async () => {
   await page.route('**/api/comments*', route => route.fulfill({
