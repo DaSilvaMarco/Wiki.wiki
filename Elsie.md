@@ -45,7 +45,9 @@ Comment mocker certains appels
 test('how to mock', async () => {
   await page.route('**/api/comments*', route => route.fulfill({
     status: 200,
-    body: [],
+    body: [
+      // mocker les informations nécessaires
+    ],
   }));
 })
 ```
