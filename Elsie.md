@@ -12,6 +12,11 @@ Permet d'afficher l'UI Mode et voir les différentes étapes des tests.
 npx playwright --headed
 ```
 
+Permet d'afficher la trace du test dans une page html
+```bash
+npx playwright --reporter=html
+```
+
 ## Examples
 
 Utiliser test.only permet de faire jouer cet unique test
