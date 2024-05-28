@@ -22,6 +22,7 @@ Utiliser test.only permet de faire jouer cet unique test
   });
 ```
 
+Exemple d'un groupe de tests avec test.beforeEach() qui est joué à chaque début de test
 ```js
 test.describe('description', async () => {
   test.beforeEach(async ({page}) => {
@@ -37,6 +38,15 @@ test.describe('description', async () => {
     await expect(page.locator('h1').first()).toHaveText(/Raton Laveur/);
   });
 });```
+
+```js
+test('how to mock', async () => {
+  await page.route('**/api/comments*', route => route.fulfill({
+    status: 200,
+    body: [],
+  }));
+})
+```
 
 ## Notes
 
