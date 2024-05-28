@@ -14,6 +14,14 @@ npx playwright --headed
 
 ## Examples
 
+Utiliser test.only permet de faire jouer cet unique test
+```js
+  test.only(async ({page}) => {
+    await page.goto('https://www.wikipedia.org/');
+    await page.locator('strong:has-text("Français")').click();
+  });
+```
+
 ```js
 test.describe('description', async () => {
   test.beforeEach(async ({page}) => {
@@ -24,7 +32,12 @@ test.describe('description', async () => {
   test('get Raton Laveur', async ({page}) => {
     await page.locator('[placeholder="Rechercher sur Wikipédia"]').click();
     await page.keyboard.type('raton laveur');
+    await expect(page.locator('#searchform-suggestions')).toBeVisible();
     await page.keyboard.press('Enter');
     await expect(page.locator('h1').first()).toHaveText(/Raton Laveur/);
   });
 });```
+
+## Notes
+
+Ask for the playwright config file and add timeout and trace if 2 failures (see grafikart video for the setup)
