@@ -13,4 +13,4 @@ Sommaire :
 - [ALGORITHME](https://github.com/DaSilvaMarco/Wiki/wiki/Algorithme)
 - [CONNEXION BDD SSH](https://github.com/DaSilvaMarco/Wiki/wiki/Bddssh)
 - [BDD](https://github.com/DaSilvaMarco/Wiki/wiki/Bdd)
-- [Elsie](https://github.com/DaSilvaMarco/Wiki/wiki/Elsie)
+- [PLAYWRIGHT](https://github.com/DaSilvaMarco/Wiki/wiki/Playwright)
