@@ -10,5 +10,5 @@
     And the user enter the password as "password"
     And the user clicks on the "Login" button
     Then the user is redirected back to the application
-    And the user should see "Bienvenue sur l'espace intranet Elsie Santé"
+    And the user should see "Bienvenue sur le site"
 ```
